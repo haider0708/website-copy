@@ -1,0 +1,23 @@
+{
+  "sites": ["https://example.com"],
+  "output_directory": "output",
+  "max_pages": 500,
+  "max_depth": 5,
+  "request_concurrency": 16,
+  "browser_concurrency": 2,
+  "asset_concurrency": 16,
+  "timeout_seconds": 30,
+  "retries": 3,
+  "delay_min_seconds": 0.25,
+  "delay_max_seconds": 1.5,
+  "allowed_extensions": [".html", ".htm", ".php", ".asp", ".aspx", ".jsp", ".css", ".js", ".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".ico", ".avif", ".woff", ".woff2", ".ttf", ".eot", ".otf", ".pdf", ".doc", ".docx", ".zip", ".mp4", ".webm", ".mp3", ".wav", ".json", ".xml", ".txt", ".map"],
+  "skip_domains": ["tdiscount.tn"],
+  "download_external_assets": true,
+  "replacement_url": "",
+  "replacement_rules": [],
+  "robots_policy": "respect",
+  "user_agent": "PythonAsyncOfflineCopier/0.1",
+  "log_level": "INFO",
+  "include_form_actions": false,
+  "include_area_hrefs": false
+}

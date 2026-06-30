@@ -1,0 +1,14 @@
+**/node_modules/
+**/dist/
+**/output/
+**/storage/
+**/.crawlee/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.pyc
+**/.venv/
+**/venv/
+cloned_websites/
+*.log
